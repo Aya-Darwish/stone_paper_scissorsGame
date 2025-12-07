@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="stone_paper_scissor Game/stone_paper_scissor Game.vcxproj" Id="8920c2f7-c496-40ec-8e19-e0db6445b9c2" />
+</Solution>
